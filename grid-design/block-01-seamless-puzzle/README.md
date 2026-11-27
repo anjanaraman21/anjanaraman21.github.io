@@ -12,18 +12,22 @@ Line-art leaves, squiggles, sparkles and dot sprays cross the seams between tile
 **Palette:** Tangerine `#FF6B1A` · Hot pink `#FF4F8B` · Deep teal `#0B5D5B` ·
 Sunshine `#FFC52E` · Cream `#FFF1DC` · Plum (text) `#2A1230`
 
-**Type:** Poppins ExtraBold headline + Playfair Display Italic accent line.
+**Type:** Poppins ExtraBold headlines, DM Serif Display Italic accents, and
+Poppins SemiBold for small lines. Only high-contrast colour pairs are used:
+plum on tangerine/pink/cream, and cream or yellow on teal.
 
 | | Col 1 | Col 2 | Col 3 |
 |---|---|---|---|
-| Row 1 | AI VISUALS · Your brand, *in full colour.* | CONTENT TIP · One photo. *Six ways to use it.* | MADE WITH AI · AI visuals *that still feel human.* |
-| Row 2 | STRATEGY · Feed first. *Then the photoshoot.* | Before → After. *phone shot to studio.* | LET'S WORK · Let's build *your grid.* + DM "GRID" |
+| Row 1 | Thailand, *in colour.* (carousel) | *Meet* PULSE. (reel) | Your café *doesn't need a photoshoot.* (carousel) |
+| Row 2 | 86% *swiped away before second 3.* (reel) | Not all angels *walk the runway.* (reel) | 3 free AI tools *for your brand.* (reel) |
 
 ## Files
-- `posts/`: the 6 final posts (1080 × 1350), named in **upload order**
-  (`upload-1_tile-6…` goes up first, `upload-6_tile-1…` goes up last).
+- `posts/`: final files named in **upload order** (`upload-1…` goes up first).
+  - carousels: `…_4x5-first-slide.png` (1080 × 1350), used as slide 1
+  - reels: `…_9x16-reel-cover.png` (1080 × 1920); its centre 3:4 is exactly the grid tile
+- `posts/4x5-all/`: 4:5 versions of all 6 tiles.
 - `preview-profile-grid.png`: the block shown under the 3 pinned posts.
-- `master.png`: the full artboard (3104 × 2700).
+- `master.png`: the full artboard (3104 × 3150, with 225 px top/bottom bleed for the reel covers).
 
 ## Editing
 Change text and colours in `build.py`, then run
