@@ -20,19 +20,26 @@ TANGERINE, SUN, TEAL, PINK = "#FF6B1A", "#FFC52E", "#0B5D5B", "#FF4F8B"
 PLUM, GREEN, CREAM = "#2A1230", "#1E7F50", "#FFF1DC"
 
 # (slug, kind, bg, ink, tag, headline lines, icon in icons/ (Noto emoji, Apache 2.0), sub line)
-POSTS = [
-    ("thailand-in-colour", "carousel", TANGERINE, PLUM, "TRAVEL SERIES",
-     ["THAILAND", "IN COLOUR"], "palm-tree", "9 shades · 1 slide each"),
-    ("meet-pulse", "reel", SUN, PLUM, "AI PRODUCT VIDEO",
+POSTS = [  # grid position, slug, bg, ink, tag, headline, icon, sub line
+    # row 1 – pinned (Nüve Skin green photo stays as is, top-left)
+    ("r1-middle-pinned", "intro", TANGERINE, PLUM, "STUDIO BY ANJANA",
+     ["HI, I'M", "ANJANA"], "waving-hand", "Content · Social media · AI visuals"),
+    ("r1-right-pinned", "cafe-mascot", SUN, PLUM, "AI MASCOT",
+     ["CAFÉ", "MASCOT"], "dog-face", "Your café mascot, made with AI"),
+    # row 2
+    ("r2-left", "stop-10-versions", PINK, PLUM, "AD TIP",
+     ["STOP MAKING", "10 VERSIONS"], "stop-sign", "of the same ad"),
+    ("r2-middle", "meet-pulse", TEAL, CREAM, "AI PRODUCT VIDEO",
      ["MEET", "PULSE"], "headphone", "No camera. No studio. 100% AI."),
-    ("cafe-pomelli", "carousel", TEAL, CREAM, "FREE AI TOOL",
-     ["CAFÉ", "PHOTOSHOOT"], "hot-beverage", "Phone photo → studio shots"),
-    ("86-percent", "reel", PINK, PLUM, "REEL TIP",
+    ("r2-right", "86-percent", PLUM, CREAM, "REEL TIP",
      ["86%", "SWIPED AWAY"], "chart-decreasing", "The fix: show the payoff in second 1"),
-    ("ai-angel", "reel", PLUM, CREAM, "AI CHARACTER",
+    # row 3
+    ("r3-left", "ai-angel", SUN, PLUM, "AI CHARACTER",
      ["NOT ALL", "ANGELS"], "smiling-face-with-halo", "Comment ANGEL for yours"),
-    ("3-free-ai-tools", "reel", GREEN, CREAM, "SAVE FOR LATER",
+    ("r3-middle", "3-free-ai-tools", TANGERINE, PLUM, "SAVE FOR LATER",
      ["3 FREE", "AI TOOLS"], "hammer-and-wrench", "Namelix · Khroma · Huemint"),
+    ("r3-right", "nuve-skin", GREEN, CREAM, "BRAND CONCEPT",
+     ["NÜVE", "SKIN"], "lotion-bottle", "Science meets glow · Vitamin C serum"),
 ]
 
 
@@ -88,10 +95,9 @@ def canvas(slug, fmt, bg, ink, tag, head, emoji, sub):
 
 
 svgs = []
-for slug, kind, bg, ink, tag, head, emoji, sub in POSTS:
-    svgs.append(canvas(slug, "4x5", bg, ink, tag, head, emoji, sub))
-    if kind == "reel":
-        svgs.append(canvas(slug, "9x16", bg, ink, tag, head, emoji, sub))
+for pos, slug, bg, ink, tag, head, icon, sub in POSTS:
+    for fmt in ("9x16", "4x5"):
+        svgs.append(canvas(f"{pos}_{slug}", fmt, bg, ink, tag, head, icon, sub))
 
 page = f'''<!doctype html>
 <html><head><meta charset="utf-8"><title>Block 02</title>

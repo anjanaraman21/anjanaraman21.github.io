@@ -4,21 +4,22 @@ Every post uses the same layout: a label pill, a 2-line Anton headline, rings
 with a centre icon, a sub-line and the handle. Only the background colour and
 the content change. Based on the Jimbo reference.
 
-| Tile | Post | Colour | Format |
-|---|---|---|---|
-| 1 top-left | THAILAND IN COLOUR · 9 shades · 1 slide each | Tangerine | carousel 4:5 |
-| 2 top-middle | MEET PULSE · No camera. No studio. 100% AI. | Sunshine | reel 9:16 |
-| 3 top-right | CAFÉ PHOTOSHOOT · Phone photo → studio shots | Teal | carousel 4:5 |
-| 4 bottom-left | 86% SWIPED AWAY · The fix: show the payoff in second 1 | Pink | reel 9:16 |
-| 5 bottom-middle | NOT ALL ANGELS · Comment ANGEL for yours | Plum | reel 9:16 |
-| 6 bottom-right | 3 FREE AI TOOLS · Namelix · Khroma · Huemint | Green | reel 9:16 |
+Updated 3 Dec 2026 for the current grid. The editable tiles are the 2 pinned posts plus
+6 reels. The green Nüve Skin pinned post (top-left) stays as it is.
 
-Text colours: plum on tangerine/sunshine/pink, cream on teal/plum/green.
+| | Left | Middle | Right |
+|---|---|---|---|
+| Row 1 (pinned) | Nüve Skin photo (fixed) | HI, I'M ANJANA · tangerine 👋 | CAFÉ MASCOT · sunshine 🐶 |
+| Row 2 | STOP MAKING 10 VERSIONS · pink 🛑 | MEET PULSE · teal 🎧 | 86% SWIPED AWAY · plum 📉 |
+| Row 3 | NOT ALL ANGELS · sunshine 😇 | 3 FREE AI TOOLS · tangerine 🛠 | NÜVE SKIN · green 🧴 |
+
+No two neighbouring tiles share a colour. Text is plum on tangerine, sunshine and pink,
+and cream on teal, plum and green.
 
 ## Files
-- `posts/upload-N_…`: final files in upload order (`upload-1` goes up first).
-- `posts/4x5-all/`: 4:5 versions of all six posts.
-- `preview-profile-grid.png`: the block under the 3 pinned posts.
+- `posts/<row>-<column>_<post>-9x16.png`: reel cover for each tile. Open the reel, then Edit → Edit cover → add from camera roll.
+- `posts/4x5/`: 4:5 versions of the same 8 covers.
+- `preview-profile-grid.png`: how the profile looks with all 8 covers swapped.
 - `icons/`: centre icons from Google Noto Emoji (Apache 2.0); swap in product cut-outs later.
 
 ## Layout
